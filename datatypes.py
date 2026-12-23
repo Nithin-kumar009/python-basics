@@ -12,9 +12,11 @@ emp={"eid":101,
      "loc":"BnG"}
 bytes=bytes([10,20,30,40,225])
 bytearray=bytearray([10,20,30,225])
+bytearray=bytearray([10,20,30,225])
 frozenset=frozenset({10,10,10,10})
+
 range= range(100)
-nontype=None
+nonetype=None
 
 print(type(eid))
 print(type(esal))
@@ -30,4 +32,4 @@ print(type(bytes))
 print(type(bytearray))
 print(type(frozenset))
 print(type(range))
-print(type(nontype))
+print(type(nonetype))

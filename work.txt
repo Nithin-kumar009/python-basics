@@ -1,0 +1,12 @@
+python statements, indentifier rules, keywords.
+
+List Data structure:
+1.group of elements,values, objects as one entity
+2.allowed duplicates and heterogeneous elements
+3.list elements are stored based on indexing
+insertion order maintained.
+
+how to read list elements? 
+using indexing.
+
+4.list is a mutable object (we can modify anywhere)
